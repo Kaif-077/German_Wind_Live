@@ -210,3 +210,4 @@ run_utc,target_date,entsoe_wind_forecast_available
 2026-12-25 19:25,2026-12-26,True
 2026-12-25 20:47,2026-12-26,True
 2026-12-26 15:03,2026-12-27,False
+2026-12-26 16:46,2026-12-27,False
